@@ -11,7 +11,7 @@ Defines a simple beam element.
 | Field      | Contents |
 | ---------- | -------- |
 | EID        | Unique element identification number. (0 < Integer)    |
-| PID        | Property identification number of PBAR or PBARL entry. (Integer > 0)    |
+| PID        | Property identification number of PBAR or PBARL entry. (Integer > 0; Default=EID)    |
 | GA, GB     | Grid point identification numbers of connection points. (Integer > 0)    | 
 | X1, X2, X3 | Components of orientation vector in the basic coordinate system. (Real)    |
 | OFFT/BIT   | Not used |
