@@ -9,9 +9,9 @@ Defines a beam element.
 | Field      | Contents |
 | ---------- | -------- |
 | EID        | Unique element identification number. (0 < Integer)    |
-| PID        | Property identification number of PBEAM or PBEAML entry. (Integer > 0)    |
-| GA, GB     | Grid point identification numbers of connection points. (Integer > 0)     | 
-| X1, X2, X3 | Components of orientation vector in the basic coordinate system. (Real)   |
+| PID        | Property identification number of PBEAM or PBEAML entry. (Integer > 0; Default=EID)    |
+| GA, GB     | Grid point identification numbers of connection points. (Integer > 0)                  | 
+| X1, X2, X3 | Components of orientation vector NU, from GA, in the nodal displacement reference frame at GA. (Real)   |
 | OFFT/BIT   | Not used |
 
 ## Remarks
