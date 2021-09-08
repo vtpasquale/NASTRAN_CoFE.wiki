@@ -14,7 +14,7 @@ Model parameter used for output control.
 | Describer    | Contents                                       |
 | ------------ | ---------------------------------------------- |
 | PARAM1       | Name of the parameter. Must be `HDF5`. (char)  |
-| VAL1         | Value of the parameter. (Integer)              |
+| VAL1         | Value of the parameter. (Integer >= -1)              |
 
 ## Remarks:
 1.  HDF5 parameter value options: 
