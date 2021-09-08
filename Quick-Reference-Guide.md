@@ -12,6 +12,8 @@ CoFE ignores unrecognized executive control and case control entries. Unrecogniz
 * [[CBEAM|CBEAM]]
 * [[CMASS1|CMASS1]]
 * [[CORD2C|CORD2C]]
+* [[CORD2R|CORD2R]]
+* [[CORD2S|CORD2S]]
 * [[MDLPRM|MDLPRM]]
 * [[PSHELL|PSHELL]]
 
