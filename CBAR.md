@@ -14,7 +14,7 @@ Defines a simple beam element.
 | PID        | Property identification number of PBAR or PBARL entry. (Integer > 0; Default=EID)    |
 | GA, GB     | Grid point identification numbers of connection points. (Integer > 0)    | 
 | X1, X2, X3 | Components of orientation vector from GA in the nodal displacement reference frame at GA. (Real)    |
-| OFFT/BIT   | Not used |
+| OFFT/BIT   | Not used. |
 
 ## Remarks
 1. Element identification numbers should be unique with respect to all other element identification numbers.
