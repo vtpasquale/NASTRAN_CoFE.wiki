@@ -22,6 +22,7 @@ CoFE ignores unrecognized executive control and case control entries. Unrecogniz
 * [[GRAV|GRAV]]
 * [[GRDSET|GRDSET]]
 * [[GRID|GRID]]
+* [[LOAD|LOAD]]
 * [[MDLPRM|MDLPRM]]
 * [[PSHELL|PSHELL]]
 
