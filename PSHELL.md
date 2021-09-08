@@ -1,5 +1,4 @@
-Defines the membrane, bending, and transverse shear properties CQUAD4
-elements.
+Defines the membrane, bending, and transverse shear properties for CTRIA3 and CQUAD4 elements.
 
 ## Format
 
