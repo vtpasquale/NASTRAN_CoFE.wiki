@@ -10,6 +10,7 @@ CoFE ignores unrecognized executive control and case control entries. Unrecogniz
 ## Bulk Data Entries
 * [[CBAR|CBAR]]
 * [[CBEAM|CBEAM]]
+* [[CMASS1|CMASS1]]
 * [[MDLPRM|MDLPRM]]
 * [[PSHELL|PSHELL]]
 
