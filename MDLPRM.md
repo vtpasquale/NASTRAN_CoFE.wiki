@@ -20,5 +20,5 @@ Model parameter used for output control.
 1.  HDF5 parameter value options: 
     - `-1` Do not create HDF5 output file. (default)
     - `>-1` Create HDF5 output file.
-2.  This entry is incompatible with some commercial Nastran versions.
+2.  This CoFE entry is only compatible with MSC Nastran (not other commercial versions).
 3.  CoFE writes only results data (not input data) to the HDF5 output file. 
