@@ -1,7 +1,4 @@
-# MDLPRM
-
 Model parameter used for output control. 
-
 
 ## Format
 
