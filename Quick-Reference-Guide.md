@@ -18,6 +18,7 @@ CoFE ignores unrecognized executive control and case control entries. Unrecogniz
 * [[METHOD|METHOD]]
 * [[SET|SET]]
 * [[SPC|SPC (Case Control)]]
+* [[SPCFORCES|SPCFORCES]]
 * [[SUBTITLE|SUBTITLE]]
 * [[TITLE|TITLE]]
 
