@@ -1,4 +1,4 @@
-Specifies the mass value of a scalar mass element (CMASS1 entries).
+Defines the properties of a CROD element.
 
 ## Format
 | 1        | 2        | 3        | 4        | 5        | 6        | 7        | 8        | 9        | 10       | 
