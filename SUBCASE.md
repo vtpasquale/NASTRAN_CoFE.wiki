@@ -10,3 +10,6 @@ Delimits and identifies a subcase.
 | Describer  | Meaning  |
 | ---------- | -------- |
 | n          | Subcase identification number. |
+
+## Remarks
+1. The equal sign can be replaced with a space (e.g., `SUBCASE 10`).
