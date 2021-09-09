@@ -10,3 +10,6 @@ Selects a static load set.
 | Describer  | Meaning  |
 | ---------- | -------- |
 | n          | Load set identification number.  |
+
+## Remarks
+1. The load can be unique for each subcase.
