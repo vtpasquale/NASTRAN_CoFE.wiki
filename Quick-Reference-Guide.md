@@ -7,6 +7,7 @@ CoFE ignores unrecognized executive control and case control entries. Unrecogniz
 
 ## Case Control Entries
 * [[ANALYSIS|ANALYSIS]]
+* [[DISPLACEMENT|DISPLACEMENT]]
 
 ## Bulk Data Entries
 * [[CBAR|CBAR]]
