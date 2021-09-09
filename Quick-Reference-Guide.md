@@ -26,5 +26,7 @@ CoFE ignores unrecognized executive control and case control entries. Unrecogniz
 * [[MAT1|MAT1]]
 * [[MDLPRM|MDLPRM]]
 * [[PARAM|PARAM]]
+* [[PBAR|PBAR]]
+* [[PBEAM|PBEAM]]
 * [[PSHELL|PSHELL]]
 
