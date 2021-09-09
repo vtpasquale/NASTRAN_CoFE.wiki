@@ -12,4 +12,4 @@ Defines a character string subtitle.
 | subtitle   | Any character string.    |
 
 ## Remarks
-1. The subtitle can unique for each subcase.
+1. The subtitle can be unique for each subcase.
