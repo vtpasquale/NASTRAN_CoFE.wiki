@@ -10,4 +10,4 @@ Selects eigenvalue extraction parameters.
 | Describer  | Meaning  |
 | ---------- | -------- |
 | LHSD       | Left hand side describers. These are ignored. |
-| n          | Set identification number of an EIGRL bulk data entry |
+| n          | Set identification number of an EIGRL bulk data entry. |
