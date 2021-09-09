@@ -12,4 +12,4 @@ Defines a character string label.
 | label      | Any character string.    |
 
 ## Remarks
-1. The label can unique for each subcase.
+1. The label can be unique for each subcase.
