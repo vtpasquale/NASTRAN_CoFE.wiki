@@ -3,7 +3,7 @@ Defines an isoparametric membrane-bending-shear quadrilateral plate element.
 ## Format
 | 1        | 2        | 3        | 4        | 5        | 6        | 7        | 8        | 9        | 10       | 
 | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | 
-| CQUAD4   | EID      | PID      | G1       | G2       | G3       | G4       | THETA or MCID | ZOFFS |        | 
+| CQUAD4   | EID      | PID      | G1       | G2       | G3       | G4       |_THETA or MCID_| _ZOFFS_ |        | 
 |          | TFLAG    | T1       | T2       | T3       | T4       |          |          |           |         |
 
 
@@ -14,8 +14,8 @@ Defines an isoparametric membrane-bending-shear quadrilateral plate element.
 | EID | Element identification number. (Integer > 0)
 | PID | Property identification number of a PSHELL entry. (Integer > 0; Default = EID)
 | Gi | Grid point identification numbers of connection points. (Integers > 0, all unique.)
-| THETA or MCID | Not used.
-| ZOFFS | Not used.
+| _THETA or MCID_ | Not used.
+| _ZOFFS_ | Not used.
 | TFLAG | An integer flag, signifying the meaning of the Ti values. (Integer 0, 1, or blank)
 | Ti | Membrane thickness of element at grid points G1 through G4. If "TFLAG" is zero or blank, then Ti are actual user specified thicknesses. See Remark 3. for default. (Real > 0.0 or blank, not all zero.) If "TFLAG" is one, then the Ti are fractions relative to the T value of the PSHELL. (Real > 0.0 or blank, not all zero.)
 
