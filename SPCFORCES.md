@@ -1,4 +1,4 @@
-Requests point forces at single point constraints.
+Requests single-point constraint loads.
 
 ## Format
 `SPCFORCES(LHSD)={ALL,n,NONE}`
