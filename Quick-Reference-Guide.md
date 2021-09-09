@@ -6,6 +6,8 @@ CoFE ignores unrecognized executive control and case control entries. Unrecogniz
 * [[SOL|SOL]]
 
 ## Case Control Entries
+**Abbreviated case control entries will be unrecognized and ignored.** For example, entering DISP rather than DISPLACEMENT, or SPCFORCE rather than SPCFORCES will result in the request being ignored.
+
 * [[ANALYSIS|ANALYSIS]]
 * [[DISPLACEMENT|DISPLACEMENT]]
 * [[EKE|EKE]]
