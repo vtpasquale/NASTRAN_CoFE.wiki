@@ -28,5 +28,6 @@ CoFE ignores unrecognized executive control and case control entries. Unrecogniz
 * [[PARAM|PARAM]]
 * [[PBAR|PBAR]]
 * [[PBEAM|PBEAM]]
+* [[PBEAML|PBEAML]]
 * [[PSHELL|PSHELL]]
 
