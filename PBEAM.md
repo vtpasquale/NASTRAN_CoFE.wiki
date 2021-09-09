@@ -38,4 +38,4 @@ where:
 </p>
 
 2. The orientation vector _v_ is defined by CBEAM entry fields X1, X2, and X3. 
-3. The shear stiffness factors K1 and K2 adjust the effective transverse shear cross-section area according to the Timoshenko beam theory.
+3. The shear stiffness factors K1 and K2 adjust the effective transverse shear cross-section area according to the Timoshenko beam theory. The values of K1 and K2 can be set to 0.0 for Euler-Bernoulli beam theory.
