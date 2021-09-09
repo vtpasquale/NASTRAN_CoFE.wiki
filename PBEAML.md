@@ -16,3 +16,13 @@ Defines the properties of a CBEAM element by cross-sectional dimensions.
 | TYPE  | Cross-section shape. See Remark 1. (Character: `ROD` or `BAR`)
 | DIMi  | Cross-section dimensions. (Real > 0.0)
 | NSM   | Nonstructural mass per unit length. (Real, Default = 0.0)
+
+## Remarks
+1. Cross-sections dimensions for TYPE=ROD
+
+![ROD](https://raw.githubusercontent.com/vtpasquale/web_assets/assets/img/rod.svg)
+
+
+2. Cross-sections dimensions for TYPE=BAR
+
+![BAR](https://raw.githubusercontent.com/vtpasquale/web_assets/assets/img/bar.svg)
