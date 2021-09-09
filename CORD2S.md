@@ -12,3 +12,6 @@ Defines a spherical coordinate system using the coordinates of three points.
 | CID        | Coordinate system identification number. (Integer > 0) |
 | RID        | Identification number of a coordinate system that is defined independently from this coordinate system. (Integer ≥ 0; Default = 0 is the basic coordinate system.) |
 | Ai, Bi, Ci | Coordinates of three points in coordinate system defined in field 3. (Real) |
+
+## Definition
+![cord2s](https://raw.githubusercontent.com/vtpasquale/web_assets/assets/img/cord2s.svg)
