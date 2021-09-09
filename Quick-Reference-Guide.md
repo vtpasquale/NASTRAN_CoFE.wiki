@@ -35,3 +35,4 @@ CoFE ignores unrecognized executive control and case control entries. Unrecogniz
 * [[PSHELL|PSHELL]]
 * [[SPC1|SPC1]]
 * [[SPC|SPC]]
+* [[SPOINT|SPOINT]]
