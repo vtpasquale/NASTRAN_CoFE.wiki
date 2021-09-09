@@ -16,6 +16,7 @@ CoFE ignores unrecognized executive control and case control entries. Unrecogniz
 * [[LABEL|LABEL]]
 * [[LOAD|LOAD (Case Control)]]
 * [[METHOD|METHOD]]
+* [[SET|SET]]
 * [[SUBTITLE|SUBTITLE]]
 * [[TITLE|TITLE]]
 
