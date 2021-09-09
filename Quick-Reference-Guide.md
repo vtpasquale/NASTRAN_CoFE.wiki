@@ -12,6 +12,7 @@ CoFE ignores unrecognized executive control and case control entries. Unrecogniz
 * [[ESE|ESE]]
 * [[FORCE|FORCE (Case Control)]]
 * [[LABEL|LABEL]]
+* [[LOAD|LOAD (Case Control)]]
 * [[SUBTITLE|SUBTITLE]]
 * [[TITLE|TITLE]]
 
@@ -30,7 +31,7 @@ CoFE ignores unrecognized executive control and case control entries. Unrecogniz
 * [[GRAV|GRAV]]
 * [[GRDSET|GRDSET]]
 * [[GRID|GRID]]
-* [[LOAD|LOAD]]
+* [[LOAD|LOAD (Bulk Data)]]
 * [[MAT1|MAT1]]
 * [[MDLPRM|MDLPRM]]
 * [[PARAM|PARAM]]
