@@ -12,4 +12,4 @@ Defines a character string title.
 | title      | Any character string.    |
 
 ## Remarks
-1. The title can unique for each subcase.
+1. The title can be unique for each subcase.
