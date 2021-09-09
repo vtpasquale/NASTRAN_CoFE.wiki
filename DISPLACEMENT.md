@@ -1,4 +1,4 @@
-Specifies the type of analysis being performed for the current subcase.
+Requests displacement output.
 
 ## Format
 `DISPLACEMENT(LHSD)={ALL,n,NONE}`
