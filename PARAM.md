@@ -19,3 +19,7 @@ Specifies values for parameters.
 | COUPMASS   | Integer    | -1       | >0 requests the generation of coupled rather than lumped mass matrices. |
 | K6ROT      | Real       | 100.0    | Used in the calculation of the stiffness for the out-of-plane rotational DOF for CQUAD4 and CTRIA3.  A value between 1.0 and 100.0 is recommended.|
 | WTMASS     | Real       | 1.0      | Scale factor used to scale the mass matrix. It's useful to set WTMAS=0.00259 for inch models that input mass data in terms of pounds mass. |
+
+
+## Remarks
+1. PARAM entries with unrecognized parameter names are ignored.
