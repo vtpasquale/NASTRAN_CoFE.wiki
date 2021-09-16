@@ -1,0 +1,17 @@
+Defines the motion at a reference grid point as the weighted average of the motions at a set of other grid points.
+
+## Format
+| 1        | 2        | 3        | 4        | 5        | 6        | 7        | 8        | 9        | 10       | 
+| -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | 
+| RBE3 | EID |  | REFGRID | REFC | WT1 | C1 | G1,1 | G1,2
+| G1,3 | G1,4 | G1,5 | -etc.- |  | 
+
+## Fields
+| Field      | Contents |
+| ---------- | -------- |
+| EID | Element identification number. (Integer > 0) |
+| REFGRID | Reference grid point identification number. (Integer > 0) |
+| REFC | Component numbers at the reference grid point. (Any of the integers 1 through 6 with no embedded blanks.) |
+| WT1 | Weighting factor for components of motion on the following entry at grid points G1,j. (Real) |
+| C1 | Component numbers with weighting factor WT1 at grid points G1,j. (Any of the integers 1 through 6 with no embedded blanks.) |
+| G1,j | Grid points with components C1 that have weighting factor WT1 in the averaging equations. (Integer > 0) |
