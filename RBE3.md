@@ -4,7 +4,7 @@ Defines the motion at a reference grid point as the weighted average of the moti
 | 1        | 2        | 3        | 4        | 5        | 6        | 7        | 8        | 9        | 10       | 
 | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | 
 | RBE3 | EID |  | REFGRID | REFC | WT1 | C1 | G1,1 | G1,2
-| G1,3 | G1,4 | G1,5 | -etc.- |  | 
+| | G1,3 | G1,4 | G1,5 | -etc.- |  | 
 
 ## Fields
 | Field      | Contents |
