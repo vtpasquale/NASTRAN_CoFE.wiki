@@ -15,4 +15,4 @@ Defines a set of single-point constraints.
 | Di | Value of enforced motion for all degrees-of-freedom designated by Gi and Ci. **Must be 0.0. See Remark 1.**
 
 ## Remarks
-1. Use the SPCD entry to specify nonzero enforced displacement values
+1. Use the SPCD entry to specify nonzero enforced displacement values.
