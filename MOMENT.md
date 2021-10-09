@@ -3,7 +3,7 @@ Defines a static moment vector at a grid point.
 ## Format
 | 1        | 2        | 3        | 4        | 5        | 6        | 7        | 8        | 9        | 10       | 
 | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | 
-| MOMENT   | SID      | G        | CID      | F        | N1       | N2       | N3       |          |          |
+| MOMENT   | SID      | G        | CID      | M        | N1       | N2       | N3       |          |          |
 
 ## Fields
 | Field      | Contents |
