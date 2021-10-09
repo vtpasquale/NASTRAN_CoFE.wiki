@@ -43,6 +43,7 @@ CoFE ignores unrecognized executive control and case control entries. Unrecogniz
 * [[LOAD|LOAD (Bulk Data)]]
 * [[MAT1|MAT1]]
 * [[MDLPRM|MDLPRM]]
+* [[MOMENT|MOMENT]]
 * [[PARAM|PARAM]]
 * [[PBAR|PBAR]]
 * [[PBEAM|PBEAM]]
