@@ -51,6 +51,7 @@ CoFE ignores unrecognized executive control and case control entries. Unrecogniz
 * [[PMASS|PMASS]]
 * [[PROD|PROD]]
 * [[PSHELL|PSHELL]]
+* [[RBE2|RBE2]]
 * [[SPC1|SPC1]]
 * [[SPC|SPC]]
 * [[SPCD|SPCD]]
