@@ -12,5 +12,5 @@ Defines a static force vector at a grid point.
 | G | Grid point identification number. (Integer > 0) |
 | CID | Coordinate system identification number. (Integer ≥ 0; Default = 0)  |
 | F | Scale factor. (Real)  |
-| Ni | Components of a vector measured in coordinate system defined by CID. (Real; at least one Ni ≠ 0.0.)  |
+| Ni | Components of the vector measured in coordinate system defined by CID. (Real; at least one Ni ≠ 0.0.)  |
 
