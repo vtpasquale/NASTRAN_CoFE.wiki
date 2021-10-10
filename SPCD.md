@@ -3,7 +3,7 @@ Defines an enforced displacement value.
 ## Format
 | 1        | 2        | 3        | 4        | 5        | 6        | 7        | 8        | 9        | 10       | 
 | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | 
-| SPC | SID | G1 | C1 | D1 | G2 | C2 | D2
+| SPCD | SID | G1 | C1 | D1 | G2 | C2 | D2
 
 
 ## Fields
