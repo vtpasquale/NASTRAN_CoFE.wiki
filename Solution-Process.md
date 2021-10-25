@@ -44,9 +44,9 @@ the first SOL entry, which is stored.
 ### `BdfEntries` Class
 
 Created from `BdfFields` object and interfaces to `Model` objects. Can
-be exported as a Nastran-formatted file using the `BdfEntries`.echo()
+be exported as a Nastran-formatted file using the `BdfEntries.echo()`
 method. Specific CaseEntry and BulkEntry subclasses must be created for
-all input data types. The `BdfEntries`.entries2model() method creates a
+all input data types. The `BdfEntries.entries2model()` method creates a
 `Model` object from a `BdfEntries` object.
 
 # Assembly Process
