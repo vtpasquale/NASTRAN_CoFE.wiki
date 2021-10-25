@@ -5,14 +5,14 @@ constructor creates and solves the model; the user inputs either: (1)
 the path to a Nastran-format input file, or (2) a `BdfEntries` object.
 Class properties are `Model` objects and `Solution` objects.
 
-## `Model` Class
+### `Model` Class
 
 Stores finite element model data and case control data. Contains methods
 for assembling and the system of equations and methods for results
 recovery. An array of `Model` objects is assembled if superelements are
 present.
 
-## `Solution` Class
+### `Solution` Class
 
 An abstract superclass -- subclasses must be created for specific
 solution types (e.g., statics, modes). Provides solution methods.
@@ -24,13 +24,13 @@ The CoFE input file process creates CoFE `Model` objects from
 Nastran-formatted input files. The process uses a sequence of
 limited-scope classes.
 
-## `BdfLines` Class
+### `BdfLines` Class
 
 Reads Nastran-formatted input file lines. Handles INCLUDE statements.
 Removes comments. Partitions executive, case control, and bulk data
 sections. Partitions the bulk data section into part superelements.
 
-## `BdfFields` Class
+### `BdfFields` Class
 
 Constructed from a `BdfLines` object. Converts Nastran input lines to
 distinct entries and fields stored as char variables in cell/struct
@@ -41,7 +41,7 @@ to handle new types of case control data or bulk data. All file
 management and executive control commands are ignored except for the for
 the first SOL entry, which is stored.
 
-## `BdfEntries` Class
+### `BdfEntries` Class
 
 Created from `BdfFields` object and interfaces to `Model` objects. Can
 be exported as a Nastran-formatted file using the `BdfEntries`.echo()
@@ -55,7 +55,7 @@ The initial `Model` properties mirror the data from the source
 `BdfEntries` object. The assembly process expands this data through the
 following methods.
 
-## `Model.preprocess()` Method
+### `Model.preprocess()` Method
 
 Performs data sorting and checking. Full geometric processing of
 coordinate systems and nodes is carried out. Degree of freedom (DOF)
@@ -115,7 +115,7 @@ numbers) are concatenated and stored in the Model object so that they
 can be used later. This duplicates data, but is cost-effective because
 repeated concatenation is expensive.
 
-## `Model.assemble()` Method
+### `Model.assemble()` Method
 
 Calculates elastic element matrices. Assembles global matrices.
 Partitions global matrices. Optionally calculates reduced analysis-set
