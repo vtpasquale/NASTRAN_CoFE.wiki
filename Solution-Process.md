@@ -3,13 +3,13 @@
 The `Cofe` class is the primary user interface class for CoFE. The class
 constructor creates and solves the model; the user inputs either: (1)
 the path to a Nastran-format input file, or (2) a `BdfEntries` object.
-Class properties are Model objects and `Solution` objects.
+Class properties are `Model` objects and `Solution` objects.
 
 ## `Model` Class
 
 Stores finite element model data and case control data. Contains methods
 for assembling and the system of equations and methods for results
-recovery. An array of `Model` classes is assembled if superelements are
+recovery. An array of `Model` objects is assembled if superelements are
 present.
 
 ## `Solution` Class
