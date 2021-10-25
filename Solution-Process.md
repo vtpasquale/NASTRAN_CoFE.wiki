@@ -65,14 +65,14 @@ access are processed and stored to speed up follow-on assembly.
 -   `Parameter.preprocess()` checks parameters and assigns default
     values if unspecified.
 
--   `CoordinateSystem.preproces```` ``s() ``` sorts the coordinate
+-   `CoordinateSystem.preprocess()` sorts the coordinate
     systems data by ID number and checks ID uniqueness. Checks and
     assembles the full interdependent system of coordinate systems.
 
 -   `Material.preprocess()` sorts the materials data by ID number and
     checks ID uniqueness.
 
--   `Property.preproc```` es``s() ``` sorts the properties data by ID
+-   `Property.preprocess()` sorts the properties data by ID
     number and checks ID uniqueness. Saves material data to property
     objects to save assembly time.
 
