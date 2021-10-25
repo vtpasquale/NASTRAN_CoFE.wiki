@@ -14,7 +14,7 @@ present.
 
 ### `Solution` Class
 
-An abstract superclass -- subclasses must be created for specific
+An abstract superclass -- subclasses are created for specific
 solution types (e.g., statics, modes). Provides solution methods.
 Contains results data.
 
